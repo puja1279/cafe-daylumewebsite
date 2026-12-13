@@ -1,0 +1,2022 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="DAYLUME Cafe, Baner and Balewadi Pune. Good food, good coffee, good company.">
+<title>DAYLUME Cafe | Your Everyday Happy Place</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #f4c542;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+:root {
+  --brown: #493126;
+  --dark: #302019;
+  --yellow: #efc75e;
+  --cream: #fffaf0;
+  --beige: #f2e8d8;
+  --caramel: #b27c4b;
+  --text: #493c33;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background: var(--cream);
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(1160px, 90%);
+  margin: auto;
+}
+
+.section {
+  padding: 90px 0;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.eyebrow {
+  color: var(--caramel);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 5vw, 48px);
+  color: var(--brown);
+  margin: 12px 0;
+}
+
+.section-heading p {
+  color: #837469;
+  line-height: 1.7;
+}
+
+/* NAVBAR */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255,250,240,.96);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 3px 20px #0000000b;
+}
+
+.nav-content {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--brown);
+}
+
+.logo span {
+  color: #d6a72e;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-links a {
+  font-size: 13px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--caramel);
+}
+
+.nav-book {
+  background: var(--brown);
+  color: white !important;
+  padding: 12px 20px;
+  border-radius: 30px;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: transparent;
+  font-size: 27px;
+  cursor: pointer;
+  color: var(--brown);
+}
+
+/* HERO */
+
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(39,25,17,.88), rgba(39,25,17,.25)),
+    url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1800') center/cover;
+}
+
+.hero-content {
+  color: white;
+  max-width: 700px;
+  padding: 100px 0;
+  animation: fadeUp 1s ease;
+}
+
+.hero-tag {
+  display: inline-block;
+  background: #efc75e;
+  color: var(--brown);
+  padding: 10px 18px;
+  border-radius: 30px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 8vw, 88px);
+  line-height: 1.08;
+  margin: 28px 0 20px;
+}
+
+.hero h1 span {
+  color: var(--yellow);
+}
+
+.hero p {
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 530px;
+  color: #f3e9dc;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 32px;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 27px;
+  border-radius: 35px;
+  font-weight: 800;
+  border: 0;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.btn-primary {
+  background: var(--yellow);
+  color: var(--brown);
+}
+
+.btn-outline {
+  color: white;
+  border: 1px solid white;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px #00000025;
+}
+
+/* INTRO STRIP */
+
+.intro-strip {
+  background: var(--yellow);
+  padding: 20px;
+  text-align: center;
+  color: var(--brown);
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.about-image {
+  position: relative;
+}
+
+.about-image img {
+  width: 100%;
+  height: 490px;
+  object-fit: cover;
+  border-radius: 15px 90px 15px 15px;
+}
+
+.about-stamp {
+  position: absolute;
+  bottom: 25px;
+  right: -20px;
+  background: var(--yellow);
+  color: var(--brown);
+  padding: 24px;
+  border-radius: 50%;
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  text-align: center;
+  transform: rotate(8deg);
+}
+
+.about-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 5vw, 47px);
+  color: var(--brown);
+  margin: 15px 0 20px;
+}
+
+.about-text p {
+  color: #817166;
+  line-height: 1.9;
+  margin-bottom: 17px;
+}
+
+.about-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.feature {
+  background: #f5eddf;
+  padding: 17px;
+  border-radius: 10px;
+  font-weight: 700;
+  color: var(--brown);
+}
+
+/* MENU */
+
+.menu-section {
+  background: #f6efe3;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 35px;
+}
+
+.filter-btn {
+  border: 1px solid #d8c5ac;
+  padding: 11px 22px;
+  border-radius: 30px;
+  background: transparent;
+  color: var(--brown);
+  font-weight: 700;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--brown);
+  color: white;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 23px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: .3s;
+  box-shadow: 0 5px 22px #00000008;
+}
+
+.product-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px #00000012;
+}
+
+.product-image {
+  height: 205px;
+  position: relative;
+  overflow: hidden;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .5s;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.07);
+}
+
+.food-tag {
+  position: absolute;
+  top: 13px;
+  left: 13px;
+  padding: 6px 11px;
+  background: var(--yellow);
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.product-info {
+  padding: 19px;
+}
+
+.product-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  color: var(--brown);
+  margin-bottom: 8px;
+}
+
+.product-info p {
+  color: #8c7e72;
+  font-size: 12px;
+  line-height: 1.6;
+  min-height: 40px;
+}
+
+.product-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 17px;
+}
+
+.price {
+  font-size: 19px;
+  color: var(--caramel);
+  font-weight: 800;
+}
+
+.add-btn {
+  background: var(--brown);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.add-btn:hover {
+  background: var(--caramel);
+}
+
+.menu-note {
+  text-align: center;
+  margin-top: 25px;
+  color: #897b6e;
+  font-size: 12px;
+}
+
+/* SIGNATURE BANNER */
+
+.signature {
+  background:
+    linear-gradient(90deg, #3a271cdd, #3a271c88),
+    url('https://images.unsplash.com/photo-1511920170033-f8396924c348?w=1500') center/cover;
+  padding: 100px 20px;
+  text-align: center;
+  color: white;
+}
+
+.signature h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 6vw, 57px);
+  margin: 15px 0;
+}
+
+.signature p {
+  color: #f2e6d7;
+  line-height: 1.8;
+}
+
+/* COMBOS */
+
+.combo-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.combo-card {
+  padding: 30px;
+  background: #f5ead7;
+  border-radius: 18px;
+  text-align: center;
+  border-bottom: 5px solid var(--yellow);
+}
+
+.combo-card .emoji {
+  font-size: 40px;
+}
+
+.combo-card h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--brown);
+  margin: 15px 0 8px;
+}
+
+.combo-card p {
+  color: #827469;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.combo-price {
+  display: block;
+  margin-top: 15px;
+  color: var(--caramel);
+  font-weight: 800;
+  font-size: 23px;
+}
+
+/* EXPERIENCE */
+
+.experience {
+  background: var(--brown);
+  color: white;
+}
+
+.experience .section-heading h2 {
+  color: white;
+}
+
+.experience .section-heading p {
+  color: #e2d3c4;
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+}
+
+.experience-card {
+  text-align: center;
+  padding: 30px 20px;
+  border: 1px solid #ffffff25;
+  border-radius: 15px;
+}
+
+.experience-card .icon {
+  font-size: 37px;
+}
+
+.experience-card h3 {
+  margin: 15px 0;
+  color: var(--yellow);
+}
+
+.experience-card p {
+  color: #e5d9ce;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* GALLERY */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 14px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: .3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.025);
+}
+
+/* REVIEWS */
+
+.reviews {
+  background: #f6efe3;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.review-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+.stars {
+  color: #d9a934;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+.review-card p {
+  color: #76675c;
+  line-height: 1.8;
+  font-style: italic;
+}
+
+.review-card h4 {
+  color: var(--brown);
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+.review-disclaimer {
+  font-size: 11px;
+  text-align: center;
+  color: #897b6e;
+  margin-top: 20px;
+}
+
+/* RESERVATION */
+
+.reservation {
+  background:
+    linear-gradient(#39271de0,#39271de0),
+    url('https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=1500') center/cover;
+  padding: 90px 20px;
+  color: white;
+}
+
+.reservation-box {
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+}
+
+.reservation-box h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 45px;
+  margin: 15px 0;
+}
+
+.reservation-box > p {
+  color: #e7d7c7;
+  line-height: 1.8;
+}
+
+.booking-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.booking-form input,
+.booking-form select {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ffffff55;
+  background: #ffffffef;
+  border-radius: 8px;
+  outline: none;
+  color: var(--brown);
+}
+
+.booking-form button {
+  grid-column: 1/-1;
+  background: var(--yellow);
+  color: var(--brown);
+  border: none;
+  border-radius: 30px;
+  padding: 16px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.booking-note {
+  margin-top: 13px;
+  font-size: 11px;
+  color: #e7d7c7;
+}
+
+/* LOCATION */
+
+.location-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.location-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  color: var(--brown);
+  margin: 15px 0;
+}
+
+.location-text p {
+  color: #827469;
+  line-height: 1.9;
+  margin-bottom: 12px;
+}
+
+.map-box {
+  min-height: 300px;
+  background: #f1e7d7;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+}
+
+.map-box h3 {
+  color: var(--brown);
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+}
+
+.map-box p {
+  margin: 10px 0;
+  color: #827469;
+}
+
+.map-box a {
+  display: inline-block;
+  background: var(--brown);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 25px;
+  margin-top: 10px;
+}
+
+/* NEWSLETTER */
+
+.newsletter {
+  background: var(--yellow);
+  padding: 55px 20px;
+  text-align: center;
+  color: var(--brown);
+}
+
+.newsletter h2 {
+  font-family: 'Playfair Display',serif;
+  font-size: 35px;
+}
+
+.newsletter p {
+  margin: 12px 0 20px;
+}
+
+.newsletter a {
+  display: inline-block;
+  background: var(--brown);
+  color: white;
+  padding: 13px 25px;
+  border-radius: 30px;
+}
+
+/* CART DRAWER */
+
+.cart-button {
+  position: fixed;
+  right: 23px;
+  bottom: 95px;
+  z-index: 1001;
+  background: var(--yellow);
+  color: var(--brown);
+  padding: 15px 20px;
+  border-radius: 35px;
+  border: none;
+  box-shadow: 0 5px 20px #0002;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.cart-panel {
+  position: fixed;
+  top: 0;
+  right: -450px;
+  width: min(420px,100%);
+  height: 100vh;
+  background: white;
+  z-index: 2000;
+  padding: 25px;
+  box-shadow: -10px 0 35px #0002;
+  transition: .35s;
+  overflow-y: auto;
+}
+
+.cart-panel.open {
+  right: 0;
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 20px;
+}
+
+.cart-header h2 {
+  font-family: 'Playfair Display',serif;
+  color: var(--brown);
+}
+
+.close-cart {
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  padding: 18px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-item h4 {
+  color: var(--brown);
+  font-size: 13px;
+}
+
+.cart-item p {
+  color: var(--caramel);
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.qty-controls button {
+  background: var(--brown);
+  color: white;
+  border: none;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.cart-total {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 0;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--brown);
+}
+
+.checkout {
+  width: 100%;
+  background: #238b55;
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.empty-cart {
+  text-align: center;
+  padding: 60px 10px;
+  color: #88786b;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #20b965;
+  color: white;
+  font-size: 25px;
+  display: grid;
+  place-items: center;
+  z-index: 1001;
+  box-shadow: 0 5px 20px #0003;
+}
+
+/* FOOTER */
+
+.footer {
+  background: #291b14;
+  color: white;
+  padding: 65px 0 25px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 45px;
+}
+
+.footer .logo {
+  color: white;
+}
+
+.footer p {
+  color: #cbb9a9;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-top: 15px;
+}
+
+.footer h3 {
+  color: var(--yellow);
+  margin-bottom: 17px;
+}
+
+.footer-links {
+  display: grid;
+  gap: 12px;
+  color: #e2d5c9;
+  font-size: 13px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #ffffff25;
+  margin-top: 45px;
+  padding-top: 22px;
+  text-align: center;
+  color: #b9a89a;
+  font-size: 12px;
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px) {
+  .product-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .about-grid,
+  .location-grid {
+    gap: 30px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media(max-width:700px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 78px;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: var(--cream);
+    flex-direction: column;
+    align-items: flex-start;
+    box-shadow: 0 10px 20px #0001;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .about-grid,
+  .location-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-image img {
+    height: 350px;
+  }
+
+  .about-stamp {
+    right: 5px;
+  }
+
+  .combo-grid,
+  .experience-grid,
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .booking-form {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-form button {
+    grid-column: auto;
+  }
+
+  .hero {
+    min-height: 590px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .section {
+    padding: 65px 0;
+  }
+}
+
+@media(max-width:450px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .gallery-grid img {
+    height: 160px;
+  }
+
+  .hero h1 {
+    font-size: 49px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="navbar">
+  <div class="container nav-content">
+
+    <a href="#home" class="logo">DAY<span>LUME</span>.</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+      ☰
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#experience">Experience</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#location">Location</a>
+      <a href="#reservation" class="nav-book">Book a Table</a>
+    </nav>
+
+  </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+
+      <span class="hero-tag">YOUR EVERYDAY HAPPY PLACE ☀</span>
+
+      <h1>
+        A Little Taste<br>
+        Of <span>Happiness.</span>
+      </h1>
+
+      <p>
+        Welcome to DAYLUME — where delicious food, beautiful coffee
+        and unforgettable moments come together.
+        Your favourite place to relax, connect and enjoy life.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">Explore Our Menu →</a>
+        <a href="#reservation" class="btn btn-outline">Reserve a Table</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="intro-strip">
+  GOOD FOOD. GOOD COFFEE. GOOD COMPANY. &nbsp; ☀ &nbsp; MADE FOR YOUR HAPPY MOMENTS.
+</div>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+  <div class="container about-grid">
+
+    <div class="about-image">
+      <img
+        src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1000"
+        alt="Cozy cafe interior">
+      <div class="about-stamp">
+        EST.<br>DAYLUME
+      </div>
+    </div>
+
+    <div class="about-text">
+      <span class="eyebrow">A PLACE TO FEEL GOOD</span>
+
+      <h2>More Than Just A Cup Of Coffee.</h2>
+
+      <p>
+        DAYLUME was imagined as a little corner of happiness —
+        a place where every visit feels comfortable, every meal
+        feels special and every coffee break becomes a memory.
+      </p>
+
+      <p>
+        Whether you are catching up with friends, taking a study
+        break, enjoying a date or simply treating yourself,
+        there is always a place for you here.
+      </p>
+
+      <div class="about-features">
+        <div class="feature">☕ Fresh Coffee</div>
+        <div class="feature">🍔 Delicious Food</div>
+        <div class="feature">🌿 Cozy Ambience</div>
+        <div class="feature">💛 Friendly Vibes</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MENU -->
+
+<section class="section menu-section" id="menu">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</span>
+      <h2>Made To Make You Smile.</h2>
+      <p>Explore our favourites, prepared with love.</p>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All Items</button>
+      <button class="filter-btn" data-filter="coffee">Coffee</button>
+      <button class="filter-btn" data-filter="veg">Vegetarian</button>
+      <button class="filter-btn" data-filter="nonveg">Non-Veg</button>
+      <button class="filter-btn" data-filter="dessert">Desserts</button>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+    <p class="menu-note">
+      Menu and prices are proposed examples. Final availability and pricing
+      will be confirmed by DAYLUME.
+    </p>
+
+  </div>
+</section>
+
+<!-- SIGNATURE -->
+
+<section class="signature">
+  <div class="container">
+    <span class="eyebrow" style="color:#efc75e">THE DAYLUME SPECIAL</span>
+    <h2>Find Your Golden Moment.</h2>
+    <p>
+      One sip, one bite, one beautiful moment at a time.
+      Come make your everyday a little brighter.
+    </p>
+    <br>
+    <a href="#menu" class="btn btn-primary">Discover Our Favourites</a>
+  </div>
+</section>
+
+<!-- COMBOS -->
+
+<section class="section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">GOOD TIMES, BETTER COMBOS</span>
+      <h2>Made For Sharing.</h2>
+      <p>Enjoy your favourites together.</p>
+    </div>
+
+    <div class="combo-grid">
+
+      <div class="combo-card">
+        <div class="emoji">☕ 🥪</div>
+        <h3>Morning Sunshine</h3>
+        <p>Hot coffee with a delicious veg sandwich.</p>
+        <span class="combo-price">₹179</span>
+      </div>
+
+      <div class="combo-card">
+        <div class="emoji">🥤 🍟</div>
+        <h3>Chill & Crunch</h3>
+        <p>Refreshing cold coffee and crispy fries.</p>
+        <span class="combo-price">₹169</span>
+      </div>
+
+      <div class="combo-card">
+        <div class="emoji">🍗 🧋</div>
+        <h3>Chicken Treat</h3>
+        <p>Grilled chicken sandwich with iced tea.</p>
+        <span class="combo-price">₹199</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section class="section experience" id="experience">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">THE DAYLUME EXPERIENCE</span>
+      <h2>Come For Coffee. Stay For The Feeling.</h2>
+      <p>A little comfort, a little happiness and a lot of good memories.</p>
+    </div>
+
+    <div class="experience-grid">
+
+      <div class="experience-card">
+        <div class="icon">☕</div>
+        <h3>Coffee Moments</h3>
+        <p>Enjoy comforting coffee and refreshing drinks whenever you need a break.</p>
+      </div>
+
+      <div class="experience-card">
+        <div class="icon">🪴</div>
+        <h3>Cozy Corners</h3>
+        <p>A warm and welcoming atmosphere for conversations, studying and relaxing.</p>
+      </div>
+
+      <div class="experience-card">
+        <div class="icon">💛</div>
+        <h3>Happy Memories</h3>
+        <p>Celebrate little moments with friends, family and your favourite people.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="section" id="gallery">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">A GLIMPSE OF THE VIBE</span>
+      <h2>Little Moments At DAYLUME.</h2>
+      <p>Good food, warm spaces and happy memories.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600" alt="Coffee">
+      <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600" alt="Cafe ambience">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600" alt="Coffee cup">
+      <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=600" alt="Cafe table">
+      <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600" alt="Pizza">
+      <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600" alt="Dessert">
+      <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600" alt="Sweet dessert">
+      <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=600" alt="Restaurant interior">
+    </div>
+
+  </div>
+</section>
+
+<!-- REVIEWS -->
+
+<section class="section reviews">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">KIND WORDS</span>
+      <h2>Made For Moments Worth Sharing.</h2>
+      <p>We look forward to hearing what you think of DAYLUME.</p>
+    </div>
+
+    <div class="review-grid">
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"A cozy place for coffee, conversations and a relaxing break."</p>
+        <h4>Sample customer feedback</h4>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"A lovely café concept with delicious food and warm vibes."</p>
+        <h4>Sample customer feedback</h4>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"The perfect idea for catching up with your favourite people."</p>
+        <h4>Sample customer feedback</h4>
+      </div>
+
+    </div>
+
+    <p class="review-disclaimer">
+      These are demonstration testimonials, not verified customer reviews.
+      Replace them with genuine feedback after opening.
+    </p>
+
+  </div>
+</section>
+
+<!-- RESERVATION -->
+
+<section class="reservation" id="reservation">
+  <div class="container reservation-box">
+
+    <span class="eyebrow" style="color:#efc75e">YOUR TABLE IS WAITING</span>
+
+    <h2>Let's Make It A DAYLUME Day.</h2>
+
+    <p>
+      Planning a coffee date, birthday celebration or friends' meetup?
+      Send us a reservation request.
+    </p>
+
+    <form class="booking-form" id="bookingForm">
+
+      <input type="text" id="bookingName" placeholder="Your Full Name" required>
+
+      <input type="tel" id="bookingPhone" placeholder="Mobile Number"
+             pattern="[0-9]{10}" required>
+
+      <input type="date" id="bookingDate" required>
+
+      <input type="time" id="bookingTime" required>
+
+      <select id="bookingGuests" required>
+        <option value="">Number of Guests</option>
+        <option value="1">1 Guest</option>
+        <option value="2">2 Guests</option>
+        <option value="3">3 Guests</option>
+        <option value="4">4 Guests</option>
+        <option value="5">5 Guests</option>
+        <option value="6">6 Guests</option>
+      </select>
+
+      <button type="submit">Request My Reservation →</button>
+
+    </form>
+
+    <p class="booking-note">
+      This sends a request through WhatsApp. Your table is not confirmed
+      until our team replies.
+    </p>
+
+  </div>
+</section>
+
+<!-- LOCATION -->
+
+<section class="section" id="location">
+  <div class="container location-grid">
+
+    <div class="location-text">
+      <span class="eyebrow">COME FIND YOUR HAPPY PLACE</span>
+
+      <h2>See You In Pune!</h2>
+
+      <p>
+        DAYLUME is planned for the Baner / Balewadi neighbourhood
+        of Pune, Maharashtra.
+      </p>
+
+      <p>📍 Baner / Balewadi, Pune, Maharashtra</p>
+      <p>☀ A welcoming neighbourhood café</p>
+      <p>📞 Contact us on WhatsApp for enquiries</p>
+
+      <a href="https://www.google.com/maps/search/?api=1&query=Baner+Balewadi+Pune"
+         target="_blank" rel="noopener"
+         class="btn btn-primary">
+         Explore Pune Location →
+      </a>
+
+      <p style="font-size:11px;margin-top:15px;">
+        Exact address and directions will be added after the shop is finalized.
+      </p>
+    </div>
+
+    <div class="map-box">
+      <div>
+        <h3>DAYLUME ☀</h3>
+        <p>Baner / Balewadi, Pune</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Baner+Balewadi+Pune"
+           target="_blank" rel="noopener">
+           View Area Map
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- NEWSLETTER / SOCIAL -->
+
+<section class="newsletter">
+  <h2>Stay A Little Closer To Sunshine.</h2>
+  <p>Follow our journey and be part of the DAYLUME family.</p>
+
+  <a href="https://www.instagram.com/cafe.daylume/"
+     target="_blank"
+     rel="noopener noreferrer">
+    📸 Follow Us On Instagram
+  </a>
+</section>
+
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <a href="#home" class="logo">DAY<span>LUME</span>.</a>
+        <p>
+          Good food. Good coffee. Good company.<br>
+          Your everyday happy place in Pune.
+        </p>
+      </div>
+
+      <div>
+        <h3>Explore</h3>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">Our Story</a>
+          <a href="#menu">Our Menu</a>
+          <a href="#gallery">Gallery</a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Visit Us</h3>
+        <div class="footer-links">
+          <span>Baner / Balewadi, Pune</span>
+          <a href="#reservation">Reservations</a>
+          <a href="#location">Location</a>
+          <a href="#menu">Order Food</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © <span id="currentYear"></span> DAYLUME Cafe. All Rights Reserved.
+      <br><br>
+      Good food. Good coffee. Good company. 💛
+    </div>
+
+  </div>
+</footer>
+
+<!-- CART BUTTON -->
+
+<button class="cart-button" id="openCart">
+  🛒 My Cart (<span id="cartCount">0</span>)
+</button>
+
+<!-- CART PANEL -->
+
+<div class="cart-panel" id="cartPanel">
+
+  <div class="cart-header">
+    <h2>Your DAYLUME Cart</h2>
+    <button class="close-cart" id="closeCart" aria-label="Close cart">×</button>
+  </div>
+
+  <div id="cartItems">
+    <div class="empty-cart">
+      <div style="font-size:45px">☕</div>
+      <p>Your cart is waiting for something delicious!</p>
+    </div>
+  </div>
+
+  <div class="cart-total">
+    <span>Total</span>
+    <span>₹<span id="cartTotal">0</span></span>
+  </div>
+
+  <button class="checkout" id="checkoutButton">
+    Order Through WhatsApp →
+  </button>
+
+  <p style="font-size:11px;color:#88786b;margin-top:12px;">
+    Orders are requests until accepted by the café.
+    Delivery charges, taxes and availability are confirmed separately.
+  </p>
+
+</div>
+
+<!-- WHATSAPP BUTTON -->
+
+<a href="https://wa.me/91XXXXXXXXXX"
+   class="whatsapp"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contact DAYLUME on WhatsApp">
+   ☎
+</a>
+
+<script>
+
+// ====================================
+// DAYLUME WEBSITE CONFIGURATION
+// ====================================
+
+// IMPORTANT:
+// Replace with your actual WhatsApp number.
+// Use country code 91 followed by your 10-digit number.
+// Example format: 919876543210
+
+const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+
+// ====================================
+// MENU PRODUCTS
+// ====================================
+
+const products = [
+
+  {
+    id: 1,
+    name: "Golden Cold Coffee",
+    category: "coffee",
+    price: 129,
+    tag: "BESTSELLER",
+    description: "Creamy, chilled and beautifully refreshing.",
+    image: "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=700"
+  },
+
+  {
+    id: 2,
+    name: "Classic Cappuccino",
+    category: "coffee",
+    price: 109,
+    tag: "COFFEE",
+    description: "Rich espresso topped with silky milk foam.",
+    image: "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=700"
+  },
+
+  {
+    id: 3,
+    name: "Iced Latte",
+    category: "coffee",
+    price: 139,
+    tag: "FAVOURITE",
+    description: "A smooth coffee treat served chilled.",
+    image: "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=700"
+  },
+
+  {
+    id: 4,
+    name: "Paneer Melt",
+    category: "veg",
+    price: 149,
+    tag: "VEG",
+    description: "Grilled sandwich filled with delicious paneer.",
+    image: "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700"
+  },
+
+  {
+    id: 5,
+    name: "Classic Veg Burger",
+    category: "veg",
+    price: 129,
+    tag: "VEG",
+    description: "Crispy patty, fresh vegetables and creamy sauce.",
+    image: "https://images.unsplash.com/photo-1550547660-d9450f859349?w=700"
+  },
+
+  {
+    id: 6,
+    name: "Cheesy Fries",
+    category: "veg",
+    price: 119,
+    tag: "VEG",
+    description: "Golden fries topped with cheesy goodness.",
+    image: "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=700"
+  },
+
+  {
+    id: 7,
+    name: "Golden Chicken Grill",
+    category: "nonveg",
+    price: 169,
+    tag: "NON-VEG",
+    description: "Grilled chicken sandwich with tasty seasoning.",
+    image: "https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=700"
+  },
+
+  {
+    id: 8,
+    name: "Chicken Burger",
+    category: "nonveg",
+    price: 179,
+    tag: "NON-VEG",
+    description: "Juicy chicken burger with fresh ingredients.",
+    image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700"
+  },
+
+  {
+    id: 9,
+    name: "Chicken Popcorn",
+    category: "nonveg",
+    price: 149,
+    tag: "NON-VEG",
+    description: "Crispy bite-sized chicken pieces.",
+    image: "https://images.unsplash.com/photo-1562967914-608f82629710?w=700"
+  },
+
+  {
+    id: 10,
+    name: "Sunshine Brownie",
+    category: "dessert",
+    price: 99,
+    tag: "SWEET TREAT",
+    description: "Rich chocolate brownie for happy moments.",
+    image: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=700"
+  },
+
+  {
+    id: 11,
+    name: "Chocolate Waffle",
+    category: "dessert",
+    price: 159,
+    tag: "DESSERT",
+    description: "Warm waffle with a chocolate finish.",
+    image: "https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=700"
+  },
+
+  {
+    id: 12,
+    name: "Brownie With Ice Cream",
+    category: "dessert",
+    price: 149,
+    tag: "SPECIAL",
+    description: "A warm brownie with a cool creamy scoop.",
+    image: "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=700"
+  }
+
+];
+
+// ====================================
+// DISPLAY MENU
+// ====================================
+
+const productGrid = document.getElementById("productGrid");
+
+function displayProducts(category = "all") {
+
+  const filteredProducts = category === "all"
+    ? products
+    : products.filter(product => product.category === category);
+
+  productGrid.innerHTML = "";
+
+  filteredProducts.forEach(product => {
+
+    const card = document.createElement("article");
+    card.className = "product-card";
+
+    card.innerHTML = `
+      <div class="product-image">
+        <img src="${product.image}"
+             alt="${product.name}"
+             loading="lazy">
+        <span class="food-tag">${product.tag}</span>
+      </div>
+
+      <div class="product-info">
+        <h3>${product.name}</h3>
+        <p>${product.description}</p>
+
+        <div class="product-bottom">
+          <span class="price">₹${product.price}</span>
+
+          <button class="add-btn"
+                  onclick="addToCart(${product.id})">
+            + Add
+          </button>
+        </div>
+      </div>
+    `;
+
+    productGrid.appendChild(card);
+
+  });
+
+}
+
+// ====================================
+// MENU FILTER
+// ====================================
+
+document.querySelectorAll(".filter-btn").forEach(button => {
+
+  button.addEventListener("click", () => {
+
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.classList.remove("active");
+    });
+
+    button.classList.add("active");
+
+    displayProducts(button.dataset.filter);
+
+  });
+
+});
+
+// ====================================
+// SHOPPING CART
+// ====================================
+
+let cart = [];
+
+function addToCart(id) {
+
+  const product = products.find(item => item.id === id);
+
+  const existingItem = cart.find(item => item.id === id);
+
+  if (existingItem) {
+    existingItem.quantity++;
+  } else {
+    cart.push({
+      ...product,
+      quantity: 1
+    });
+  }
+
+  updateCart();
+
+}
+
+function changeQuantity(id, change) {
+
+  const item = cart.find(product => product.id === id);
+
+  if (!item) return;
+
+  item.quantity += change;
+
+  if (item.quantity <= 0) {
+    cart = cart.filter(product => product.id !== id);
+  }
+
+  updateCart();
+
+}
+
+function updateCart() {
+
+  const cartItems = document.getElementById("cartItems");
+
+  const cartCount = document.getElementById("cartCount");
+
+  const cartTotal = document.getElementById("cartTotal");
+
+  const totalQuantity = cart.reduce(
+    (sum, item) => sum + item.quantity, 0
+  );
+
+  const totalPrice = cart.reduce(
+    (sum, item) => sum + item.price * item.quantity, 0
+  );
+
+  cartCount.textContent = totalQuantity;
+
+  cartTotal.textContent = totalPrice;
+
+  if (cart.length === 0) {
+
+    cartItems.innerHTML = `
+      <div class="empty-cart">
+        <div style="font-size:45px">☕</div>
+        <p>Your cart is waiting for something delicious!</p>
+      </div>
+    `;
+
+    return;
+
+  }
+
+  cartItems.innerHTML = cart.map(item => `
+
+    <div class="cart-item">
+
+      <div>
+        <h4>${item.name}</h4>
+        <p>₹${item.price} × ${item.quantity}</p>
+      </div>
+
+      <div class="qty-controls">
+
+        <button onclick="changeQuantity(${item.id},-1)">−</button>
+
+        <span>${item.quantity}</span>
+
+        <button onclick="changeQuantity(${item.id},1)">+</button>
+
+      </div>
+
+    </div>
+
+  `).join("");
+
+}
+
+// ====================================
+// CART OPEN AND CLOSE
+// ====================================
+
+const cartPanel = document.getElementById("cartPanel");
+
+document.getElementById("openCart").addEventListener("click", () => {
+  cartPanel.classList.add("open");
+});
+
+document.getElementById("closeCart").addEventListener("click", () => {
+  cartPanel.classList.remove("open");
+});
+
+// ====================================
+// WHATSAPP ORDER
+// ====================================
+
+function sendWhatsApp(message) {
+
+  if (!/^91[0-9]{10}$/.test(WHATSAPP_NUMBER)) {
+
+    alert("Please add your actual WhatsApp number in the website code first.");
+
+    return;
+
+  }
+
+  const url = "https://wa.me/" + WHATSAPP_NUMBER +
+    "?text=" + encodeURIComponent(message);
+
+  window.open(url, "_blank", "noopener");
+
+}
+
+document.getElementById("checkoutButton").addEventListener("click", () => {
+
+  if (cart.length === 0) {
+
+    alert("Your cart is empty. Please select something from our menu!");
+
+    return;
+
+  }
+
+  const orderList = cart.map(item =>
+    `${item.name} x ${item.quantity} = ₹${item.price * item.quantity}`
+  ).join("\n");
+
+  const total = cart.reduce(
+    (sum, item) => sum + item.price * item.quantity, 0
+  );
+
+  const message =
+    "Hello DAYLUME! ☀\n\nI would like to request this order:\n\n" +
+    orderList +
+    "\n\nTotal: ₹" + total +
+    "\n\nPlease confirm availability and pickup/delivery details.";
+
+  sendWhatsApp(message);
+
+});
+
+// ====================================
+// TABLE RESERVATION
+// ====================================
+
+const bookingDate = document.getElementById("bookingDate");
+
+const today = new Date();
+
+const localToday = new Date(
+  today.getTime() - today.getTimezoneOffset() * 60000
+).toISOString().split("T")[0];
+
+bookingDate.min = localToday;
+
+document.getElementById("bookingForm").addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  const name = document.getElementById("bookingName").value.trim();
+
+  const phone = document.getElementById("bookingPhone").value.trim();
+
+  const date = document.getElementById("bookingDate").value;
+
+  const time = document.getElementById("bookingTime").value;
+
+  const guests = document.getElementById("bookingGuests").value;
+
+  if (!/^[0-9]{10}$/.test(phone)) {
+
+    alert("Please enter a valid 10-digit mobile number.");
+
+    return;
+
+  }
+
+  const message =
+    "Hello DAYLUME! ☀\n\nI would like to request a table reservation.\n\n" +
+    "Name: " + name +
+    "\nPhone: " + phone +
+    "\nDate: " + date +
+    "\nTime: " + time +
+    "\nGuests: " + guests +
+    "\n\nPlease confirm my reservation.";
+
+  sendWhatsApp(message);
+
+});
+
+// ====================================
+// MOBILE NAVIGATION
+// ====================================
+
+const menuToggle = document.getElementById("menuToggle");
+
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+
+  navLinks.classList.toggle("show");
+
+  menuToggle.textContent =
+    navLinks.classList.contains("show") ? "✕" : "☰";
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+  link.addEventListener("click", () => {
+
+    navLinks.classList.remove("show");
+
+    menuToggle.textContent = "☰";
+
+  });
+
+});
+
+// ====================================
+// FOOTER YEAR
+// ====================================
+
+document.getElementById("currentYear").textContent =
+  new Date().getFullYear();
+
+// ====================================
+// INITIALIZE WEBSITE
+// ====================================
+
+displayProducts();
+
+updateCart();
+
+</script>
+
+</body>
+</html>
+
